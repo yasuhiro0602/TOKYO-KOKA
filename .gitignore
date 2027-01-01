@@ -1,0 +1,10 @@
+# Never commit signing material or local scratch to the public repo.
+secrets-kit/
+account-setup/
+work/
+native/node_modules/
+AuthKey_*.p8
+Tokyo_Koka_Mikata_App_Store.mobileprovision
+distribution.p12
+register-secrets.ps1
+*.zip
